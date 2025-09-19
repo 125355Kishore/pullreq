@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Command Prompt Interface</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        .command-container {
+            margin: 20px 0;
+        }
+        #commandInput {
+            width: 70%;
+            padding: 10px;
+            margin-right: 10px;
+        }
+        #executeBtn {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        #executeBtn:hover {
+            background-color: #45a049;
+        }
+        #output {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f5f5f5;
+            border: 1px solid #ddd;
+            min-height: 100px;
+            white-space: pre-wrap;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>Command Prompt Interface</h1>
+    <div class="command-container">
+        <input type="text" id="commandInput" placeholder="Enter your command...">
+        <button id="executeBtn">Execute</button>
+    </div>
+    <div id="output">Output will appear here...</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
